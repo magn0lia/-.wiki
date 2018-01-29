@@ -1,0 +1,13 @@
+Welcome to the - wiki!
+代码审计-人工审计
+   思路 1.标注出高危行为入口函数
+        2.标注数据获取来源
+         3.标注数据过滤函数
+          4.回溯调用过程
+   自动化审计产品
+          1.foritify
+          2.Coverity http://scan.coverity.com
+            支持开源代码免费审计
+          3.FindBugs
+            
+      
